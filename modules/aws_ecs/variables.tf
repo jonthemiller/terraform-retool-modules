@@ -203,6 +203,12 @@ variable "rds_publicly_accessible" {
   description = "Whether the RDS instance should be publicly accessible. Defaults to false."
 }
 
+variable "rds_backup_retention_period" {
+  type        = number
+  default     = null
+  description = "The days to retain backups for RDS. Defaults to 0, which means backups are disabled."
+}
+
 variable "rds_performance_insights_enabled" {
   type        = bool
   default     = true
